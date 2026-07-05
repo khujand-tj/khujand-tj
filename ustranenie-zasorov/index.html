@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Устранение засоров в Худжанде - Усто Мастер Сервис</title>
+  <meta name="description" content="Устранение засоров в Худжанде: прочистка раковин, унитазов, ванн, душевых, канализационных стояков, диагностика причин засора и аварийный выезд.">
+  <meta name="keywords" content="устранение засоров Худжанд, прочистка канализации, засор унитаза, засор раковины">
+  <link rel="canonical" href="https://khujand-tj.github.io/ustranenie-zasorov/">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-image { animation: heroZoom 24s ease-in-out infinite alternate; }
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    @keyframes heroZoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/15 bg-slate-950/80 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <a href="/" class="text-lg font-semibold tracking-wide text-cyan-300">Усто Мастер Сервис</a>
+      <a href="#zayavka" class="rounded-md bg-cyan-400 px-4 py-2 text-sm font-semibold text-slate-950">Вызвать мастера</a>
+    </div>
+  </header>
+  <main>
+    <section class="relative min-h-screen overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1900&q=80" alt="Устранение засора" class="hero-image absolute inset-0 h-full w-full object-cover">
+      <div class="absolute inset-0 bg-slate-950/70"></div>
+      <div class="relative mx-auto flex min-h-screen max-w-7xl items-center px-4 pt-24 pb-16 sm:px-6 lg:px-8"><div class="max-w-3xl"><p class="text-sm uppercase tracking-[0.22em] text-cyan-300">Усто Мастер Сервис</p><h1 class="mt-4 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">Устранение засоров в Худжанде</h1><p class="mt-5 max-w-2xl text-slate-200">Быстро устраняем бытовые и сложные засоры в квартире, доме и коммерческих помещениях.</p><a href="#zayavka" class="mt-8 inline-flex rounded-md bg-cyan-400 px-6 py-3 font-semibold text-slate-950">Оставить заявку</a></div></div>
+    </section>
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <h2 class="reveal text-3xl font-bold sm:text-4xl">Услуги по прочистке засоров</h2>
+      <div class="mt-10 space-y-8 text-slate-200">
+        <article class="reveal border-t border-white/15 pt-6"><h3 class="text-2xl font-semibold text-cyan-300">1. Бытовые точки</h3><ul class="mt-3 list-disc space-y-2 pl-6"><li>Раковины и кухонные мойки.</li><li>Ванны и душевые поддоны.</li><li>Унитазы и напольные трапы.</li></ul></article>
+        <article class="reveal border-t border-white/15 pt-6"><h3 class="text-2xl font-semibold text-cyan-300">2. Канализационные линии</h3><ul class="mt-3 list-disc space-y-2 pl-6"><li>Прочистка внутренних труб и стояков.</li><li>Механическая прочистка тросом.</li><li>Профилактика повторных засоров.</li></ul></article>
+        <article class="reveal border-t border-white/15 pt-6"><h3 class="text-2xl font-semibold text-cyan-300">3. Диагностика и герметичность</h3><ul class="mt-3 list-disc space-y-2 pl-6"><li>Определение причины и места засора.</li><li>Проверка стыков и уклонов.</li><li>Рекомендации по дальнейшей эксплуатации.</li></ul></article>
+      </div>
+    </section>
+    <section id="zayavka" class="border-t border-white/15"><div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8"><h2 class="reveal text-3xl font-bold sm:text-4xl">Вызвать мастера по засорам</h2><div class="reveal mt-8 flex gap-4"><a href="https://master.5shanbe.tj/uslugi/santekhnik" class="rounded-md bg-cyan-400 px-6 py-3 font-semibold text-slate-950">Вызвать усто для чистки засоров</a><a href="/" class="rounded-md border border-white/40 px-6 py-3 font-semibold">На главную</a></div></div></section>
+  </main>
+  <footer class="border-t border-white/15 px-4 py-8 text-sm text-slate-400">© <span id="year"></span> Усто Мастер Сервис</footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-visible"); observer.unobserve(e.target); } }), { threshold: 0.15 });
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
